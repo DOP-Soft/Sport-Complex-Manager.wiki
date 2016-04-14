@@ -1,0 +1,1 @@
+![Database visual model](https://github.com/DOP-Soft/Sport-Complex-Manager/blob/master/Docs/Diagrams%20images/Database_diagram.PNG)
