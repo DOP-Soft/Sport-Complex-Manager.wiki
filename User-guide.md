@@ -15,7 +15,7 @@
 5. If error has been occurred or you want to remove database later, you can run _drop.sql_ to remove all database objects. After that you should to **remove database** from SQL Server Management Studio manually - right click on database in Object Explorer/Databases and command "Delete";
 6. Then correctly configure connection string in SportsComplex.DesktopUI\App.config. You can read more on this link http://www.connectionstrings.com/sqlconnection/;
 7. Set project SportsComplex.DesktopUI as StartUp Project. For that you should go to solution, right click on the SportsComplex.DesktopUI project and click on "Set as StartUp Project";
-8. After these steps you can finally run the solution - press F5(in debug mode) and CTRL+F5 for simple run.
+8. After these steps you can finally run the solution - press F5(in debug mode) or CTRL+F5 for simple run.
 
 **P.S.** Don't forget about default login data:
   * Login: admin
